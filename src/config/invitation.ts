@@ -78,7 +78,7 @@ export const invitation = {
     { name: "John", phone: "8971388990" },
     { name: "Sharon", phone: "9449322702" },
   ],
-  rsvp: { enabled: true, deadlineText: "Please RSVP by 20th December 2026" },
+  rsvp: { enabled: true, deadlineText: "Please RSVP by 31st December 2026" },
   guestbook: { enabled: true },
   // After the event: set to a gallery URL to show a link in the thank-you scene.
   memoriesUrl: "" as string,
